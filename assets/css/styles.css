@@ -1151,11 +1151,28 @@ active-link::after{
   }
 }
 
-@media (width >= 390px) and (width <= 430px){
-  .contact__form{
+@media (width <= 451px){
+  .contact__container{
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact__content{
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact__form,
+  .contact__link{
     width: 100%;
     max-width: 400px;
     transform: none;
+    min-width: 0;
+    justify-self: center;
+  }
+  .contact__info,
+  .contact__text{
+    min-width: 0;
+  }
+  .contact__address{
+    overflow-wrap: anywhere;
   }
 }
 
